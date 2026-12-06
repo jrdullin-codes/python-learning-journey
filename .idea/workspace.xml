@@ -4,44 +4,40 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="practice activity5 for final exam">
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans2.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans3.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans4.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans5.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/ans5.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N2/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N3/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N5/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N6/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N2/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N3/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N4/ans1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N5/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/PythonProject.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
+    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="more practice">
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f1/act/act1/N1/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f1/act/act1/N2/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f1/act/act1/N3/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f1/act/act1/N4/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f1/act/act1/N5/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f2/act/act2/N1/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f2/act/act2/N2/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f2/act/act2/N3/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f2/act/act2/N4/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f2/act/act2/N5/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f2/act/act2/N6/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f3/act/act3/N2/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f3/act/act3/N3/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f3/act/act3/N4/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f3/act/act3/N5/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f3/act/act3/N6/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f4/act/act4/N1/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f4/act/act4/N2/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f4/act/act4/N3/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f4/act/act4/N4/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f4/act/act4/N5/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f4/act/act4/N6/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f5/act/act5/N1/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f5/act/act5/N2/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f5/act/act5/N3/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f5/act/act5/N4/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/f5/act/act5/N5/ans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/instruction1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/instruction2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/instruction3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/instruction4" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PythonProject3/instruction5" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Calunod/game.py" beforeDir="false" afterPath="$PROJECT_DIR$/Calunod/game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Fol1/Act/Act5/N1/ans.py" beforeDir="false" afterPath="$PROJECT_DIR$/Fol1/Act/Act5/N1/ans.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/My_game/1st_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/My_game/1st_game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/My_game/2ns_game.py" beforeDir="false" afterPath="$PROJECT_DIR$/My_game/2ns_game.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N1/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N2/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N2/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N3/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N3/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N4/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N4/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N5/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N5/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f2/act/act1/N6/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f2/act/act2/N6/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N1/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N2/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N2/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N3/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N3/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N4/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N4/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N5/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N5/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f3/act/act1/N6/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f3/act/act3/N6/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f4/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N1/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f4/act/act1/N2/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f4/act/act4/N4/ans1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/PythonProject4/f5/act/act1/N1/ans1.py" beforeDir="false" afterPath="$PROJECT_DIR$/PythonProject4/f5/act/act5/N1/ans1.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,6 +56,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jrdullin-codes&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jrdullin-codes/python-activities.git&quot;,
+    &quot;accountId&quot;: &quot;48d410c8-0080-4f4b-aea0-10096a763ebd&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
   &quot;fromUser&quot;: false
@@ -82,6 +90,7 @@
     "Python.activity practice.executor": "Run",
     "Python.activity.executor": "Run",
     "Python.ans.executor": "Run",
+    "Python.ans.py.executor": "Run",
     "Python.ans0.executor": "Run",
     "Python.ans1.executor": "Run",
     "Python.ans123.executor": "Run",
@@ -143,7 +152,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/Users/JR Dullin Maghanoy/OneDrive/Desktop/School Purposes/PythonProject/PythonProject4/f5/act/act1/N5",
+    "last_opened_file_path": "C:/Users/JR Dullin Maghanoy/OneDrive/Desktop/School Purposes/PythonProject/PythonProject3/f5/act/act5/N5",
     "node.js.detected.package.jshint": "true",
     "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
@@ -152,18 +161,18 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N5" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N4" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N3" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f5\act\act1\N2" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f4\act\N6" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f5\act\act5\N5" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f5\act\act5\N4" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f5\act\act5\N3" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f5\act\act5\N2" />
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f4\act\act4\N6" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f1\act\act1\N1" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f4\act\act1" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Folder1\Activity" />
     </key>
   </component>
   <component name="RunManager">
@@ -348,15 +357,35 @@
       <option name="project" value="LOCAL" />
       <updated>1796291072065</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="more practice">
+      <option name="closed" value="true" />
+      <created>1796492825604</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796492825604</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="practice activity5 for final exam" />
-    <option name="LAST_COMMIT_MESSAGE" value="practice activity5 for final exam" />
+    <MESSAGE value="more practice" />
+    <option name="LAST_COMMIT_MESSAGE" value="more practice" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/practice_python_codes_py$activity.coverage" NAME="activity Coverage Results" MODIFIED="1791248985704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
