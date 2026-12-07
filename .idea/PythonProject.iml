@@ -5,6 +5,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Folder123/Activity123" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/PythonProject4/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/PythonProject9/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="~\OneDrive\Desktop\School Purposes\PythonProject\.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />

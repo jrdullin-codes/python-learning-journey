@@ -1,0 +1,6 @@
+1. Display all numbers greater than 10: [12, 18, 24, 15, 21]
+2. Count how many numbers are even: 5
+3. Calculate the sum of all odd numbers: 51
+4. Largest numbers: 24
+5. Smallest numbers: 3
+6. Average: 12.3
