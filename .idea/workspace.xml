@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="help classmate/assess">
-      <change afterPath="$PROJECT_DIR$/help classmate" afterDir="false" />
-    </list>
+    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="guide/help classmate" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -136,10 +134,10 @@
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f4\act\act4\N6" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject3\f1\act\act1\N1" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\PythonProject4\f4\act\act1" />
-      <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject" />
       <recent name="C:\Users\JR Dullin Maghanoy\OneDrive\Desktop\School Purposes\PythonProject\Fol2\Act\Act5" />
     </key>
   </component>
@@ -357,7 +355,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796656544517</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="guide/help classmate">
+      <option name="closed" value="true" />
+      <created>1796656879663</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796656879663</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -379,7 +385,8 @@
     <MESSAGE value="more practice" />
     <MESSAGE value="help classmate/assist" />
     <MESSAGE value="help classmate/assess" />
-    <option name="LAST_COMMIT_MESSAGE" value="help classmate/assess" />
+    <MESSAGE value="guide/help classmate" />
+    <option name="LAST_COMMIT_MESSAGE" value="guide/help classmate" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/practice_python_codes_py$activity.coverage" NAME="activity Coverage Results" MODIFIED="1791248985704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
