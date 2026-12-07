@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="more practice">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="help classmate/assess">
+      <change afterPath="$PROJECT_DIR$/help classmate" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -341,7 +341,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796528048296</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="help classmate/assist">
+      <option name="closed" value="true" />
+      <created>1796656517868</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796656517869</updated>
+    </task>
+    <task id="LOCAL-00005" summary="help classmate/assess">
+      <option name="closed" value="true" />
+      <created>1796656544517</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796656544517</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -361,7 +377,9 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="practice activity5 for final exam" />
     <MESSAGE value="more practice" />
-    <option name="LAST_COMMIT_MESSAGE" value="more practice" />
+    <MESSAGE value="help classmate/assist" />
+    <MESSAGE value="help classmate/assess" />
+    <option name="LAST_COMMIT_MESSAGE" value="help classmate/assess" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/practice_python_codes_py$activity.coverage" NAME="activity Coverage Results" MODIFIED="1791248985704" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
