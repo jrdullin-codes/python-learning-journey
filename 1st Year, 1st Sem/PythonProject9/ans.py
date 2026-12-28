@@ -12,7 +12,7 @@ from f.act.act1.n4 import ans as N4
 from f.act.act1.n5 import ans as N5
 from f.act.act1.n6 import ans as N6
 
-with open ("ans.txt","w") as f:
+with open ("ans.txt", "w") as f:
     f.write(f"1. Display all numbers greater than 10: {N1.greater}\n")
     f.write(f"2. Count how many numbers are even: {N2.evenCount}\n")
     f.write(f"3. Calculate the sum of all odd numbers: {N3.oddSum}\n")
