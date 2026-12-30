@@ -1,4 +1,4 @@
-Sticky-To-Do-Lists.pyimport json
+import json
 import tkinter as tk
 from pathlib import Path
 from tkinter import messagebox, simpledialog
