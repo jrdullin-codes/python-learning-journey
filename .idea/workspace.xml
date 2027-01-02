@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="Update.">
-      <change afterPath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-Networth-Tracker/Sticky-Networth-Tracker.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-Daily-Post-Tracker/posts.json" beforeDir="false" afterPath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-Daily-Post-Tracker/posts.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-Roadmap-Tracker/Sticky-Roadmap-Tracker.py" beforeDir="false" afterPath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-Roadmap-Tracker/Sticky-Roadmap-Tracker.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-To-Do-Lists/tasks.json" beforeDir="false" afterPath="$PROJECT_DIR$/1st Year, 2nd Sem/Github Projects/Sticky-To-Do-Lists/tasks.json" afterDir="false" />
-    </list>
+    <list default="true" id="65175390-cafb-46e3-b291-66d83548f9c2" name="Changes" comment="Update." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -427,7 +421,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798619750641</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="Update.">
+      <option name="closed" value="true" />
+      <created>1798810756708</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1798810756708</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

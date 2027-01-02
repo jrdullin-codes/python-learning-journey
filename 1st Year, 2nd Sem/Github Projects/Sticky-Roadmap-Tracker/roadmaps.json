@@ -1,0 +1,292 @@
+{
+  "current": 0,
+  "roadmaps": [
+    {
+      "name": "Python Mastery Roadmap",
+      "stages": [
+        {
+          "name": "1. Basics",
+          "steps": [
+            {
+              "name": "Install Python and PyCharm",
+              "done": true
+            },
+            {
+              "name": "Print, input and comments",
+              "done": true
+            },
+            {
+              "name": "Variables and data types",
+              "done": true
+            },
+            {
+              "name": "Operators and f-strings",
+              "done": true
+            },
+            {
+              "name": "String methods",
+              "done": true
+            }
+          ]
+        },
+        {
+          "name": "2. Control Flow",
+          "steps": [
+            {
+              "name": "if, elif, else",
+              "done": true
+            },
+            {
+              "name": "for loops and range",
+              "done": true
+            },
+            {
+              "name": "while, break, continue",
+              "done": true
+            },
+            {
+              "name": "Project: number guessing",
+              "done": true
+            }
+          ]
+        },
+        {
+          "name": "3. Data Structures",
+          "steps": [
+            {
+              "name": "Lists and tuples",
+              "done": false
+            },
+            {
+              "name": "Sets and dictionaries",
+              "done": false
+            },
+            {
+              "name": "Slicing",
+              "done": false
+            },
+            {
+              "name": "List and dict comprehensions",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "4. Functions and Modules",
+          "steps": [
+            {
+              "name": "Parameters and return",
+              "done": false
+            },
+            {
+              "name": "*args and **kwargs",
+              "done": false
+            },
+            {
+              "name": "Scope and lambda",
+              "done": false
+            },
+            {
+              "name": "Import your own modules",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "5. Files and Errors",
+          "steps": [
+            {
+              "name": "Read and write files",
+              "done": false
+            },
+            {
+              "name": "Work with JSON and CSV",
+              "done": false
+            },
+            {
+              "name": "try and except",
+              "done": false
+            },
+            {
+              "name": "Read error tracebacks",
+              "done": false
+            },
+            {
+              "name": "Use the debugger",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "6. OOP",
+          "steps": [
+            {
+              "name": "Classes and objects",
+              "done": false
+            },
+            {
+              "name": "__init__ and methods",
+              "done": false
+            },
+            {
+              "name": "Inheritance",
+              "done": false
+            },
+            {
+              "name": "Dataclasses",
+              "done": false
+            },
+            {
+              "name": "Project: refactor a tracker",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "7. Intermediate Python",
+          "steps": [
+            {
+              "name": "Iterators and generators",
+              "done": false
+            },
+            {
+              "name": "Decorators",
+              "done": false
+            },
+            {
+              "name": "Context managers",
+              "done": false
+            },
+            {
+              "name": "Type hints",
+              "done": false
+            },
+            {
+              "name": "Regular expressions",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "8. Developer Tools",
+          "steps": [
+            {
+              "name": "Git and GitHub",
+              "done": false
+            },
+            {
+              "name": "Virtual environments",
+              "done": false
+            },
+            {
+              "name": "Install packages with pip",
+              "done": false
+            },
+            {
+              "name": "PEP 8 clean code",
+              "done": false
+            },
+            {
+              "name": "Read official docs",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "9. Testing and Algorithms",
+          "steps": [
+            {
+              "name": "Write tests with pytest",
+              "done": false
+            },
+            {
+              "name": "Big O basics",
+              "done": false
+            },
+            {
+              "name": "Searching and sorting",
+              "done": false
+            },
+            {
+              "name": "Recursion",
+              "done": false
+            },
+            {
+              "name": "Solve 50 practice problems",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "10. Data and the Web",
+          "steps": [
+            {
+              "name": "Use an API with requests",
+              "done": false
+            },
+            {
+              "name": "SQL with sqlite3",
+              "done": false
+            },
+            {
+              "name": "Web app with Flask",
+              "done": false
+            },
+            {
+              "name": "async and await basics",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "11. Pick a Path",
+          "steps": [
+            {
+              "name": "Try automation scripts",
+              "done": false
+            },
+            {
+              "name": "Try data with pandas",
+              "done": false
+            },
+            {
+              "name": "Try AI with an API",
+              "done": false
+            },
+            {
+              "name": "Choose one to go deeper",
+              "done": false
+            }
+          ]
+        },
+        {
+          "name": "12. Master It",
+          "steps": [
+            {
+              "name": "Build a large project",
+              "done": false
+            },
+            {
+              "name": "Write tests and a README",
+              "done": false
+            },
+            {
+              "name": "Publish it on GitHub",
+              "done": false
+            },
+            {
+              "name": "Review and improve old code",
+              "done": false
+            },
+            {
+              "name": "Teach a topic to a friend",
+              "done": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "portfolio_added": true,
+  "python_added": true
+}

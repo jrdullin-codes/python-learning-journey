@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of JR Dullin Maghanoy — First-year BSIT student at the University of Northwestern Mindanao learning HTML, CSS, Python, and AI-assisted development.">
+    <title>JR Dullin Maghanoy — Portfolio</title>
+
+    <!-- Prevent theme flash on load -->
+    <script>
+        (function () {
+            try {
+                const saved = localStorage.getItem("portfolio-theme");
+                const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                document.documentElement.setAttribute("data-theme", saved || preferred);
+            } catch (e) {}
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="site-header" id="site-header">
+        <nav class="navbar container" aria-label="Primary navigation">
+            <a href="#home" class="brand" aria-label="JR Dullin Maghanoy home">
+                <span class="brand-mark" aria-hidden="true">JR</span>
+                <span class="brand-name">JR Dullin</span>
+            </a>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#message" class="nav-link">Message</a>
+            </div>
+
+            <div class="nav-actions">
+                <div class="social-mini" aria-label="Social links">
+                    <a href="https://github.com/jrdullin-codes" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/j-r-maghanoy-391890452/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+
+                <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+                </button>
+
+                <a href="mailto:jr.maghanoy@nmsc.edu.ph" class="btn btn-sm btn-primary nav-email-btn">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <span>Email</span>
+                </a>
+
+                <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <i class="fa-solid fa-bars icon-bars" aria-hidden="true"></i>
+                    <i class="fa-solid fa-xmark icon-close" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-menu" id="mobile-menu" hidden>
+            <a href="#about" class="mobile-link">About Me</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#message" class="mobile-link">Direct Message</a>
+            <div class="mobile-socials">
+                <a href="https://github.com/jrdullin-codes" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/j-r-maghanoy-391890452/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                </a>
+                <a href="mailto:jr.maghanoy@nmsc.edu.ph">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i> Email
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- SECTION 1 : HERO -->
+        <section class="hero" id="home">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="bg-grid"></div>
+                <div class="glow glow-1"></div>
+                <div class="glow glow-2"></div>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="status-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>BSIT 1st Year &bull; UNM Tangub City</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">JR Dullin</span>
+                        <span class="wave" aria-hidden="true">👋</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        I'm a first-year BSIT student at the University of Northwestern Mindanao (UNM) in Tangub City.
+                        I'm learning web development with <strong>HTML</strong> and <strong>CSS</strong>, building my programming skills with <strong>Python</strong>,
+                        and using <strong>AI tools</strong> to learn faster and solve problems. This portfolio showcases what I'm building as I grow as a developer.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                            <span>View Projects</span>
+                        </a>
+                        <a href="#message" class="btn btn-secondary">
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            <span>Direct Message</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-jump-links" aria-label="Quick section links">
+                        <a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About</a>
+                        <a href="#skills"><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</a>
+                        <a href="#contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+                    </div>
+                </div>
+
+                <div class="hero-media reveal">
+                    <div class="portrait-wrapper">
+                        <div class="portrait-ring" aria-hidden="true"></div>
+                        <a href="#about" class="portrait-frame" aria-label="Scroll to About Me">
+                            <img src="images/profile.jpg" alt="Portrait headshot of JR Dullin Maghanoy in a suit" width="380" height="380">
+                        </a>
+
+                        <div class="floating-badge badge-top" aria-hidden="true">
+                            <i class="fa-brands fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="floating-badge badge-left" aria-hidden="true">
+                            <i class="fa-solid fa-code"></i>
+                            <span>HTML &amp; CSS</span>
+                        </div>
+                        <div class="floating-badge badge-bottom" aria-hidden="true">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            <span>AI Tools</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Snapshot Strip -->
+            <div class="container">
+                <div class="stats-strip reveal">
+                    <div class="stat-item">
+                        <span class="stat-value">BSIT</span>
+                        <span class="stat-label">1st Year @ UNM</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">5</span>
+                        <span class="stat-label">Core Skills Built</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">4</span>
+                        <span class="stat-label">Featured Works</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">2025–26</span>
+                        <span class="stat-label">High School Grad</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : ABOUT ME -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">01 / Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-desc">
+                        I graduated from St. Joseph High School of Sinacaban Inc. in 2025–2026.
+                        When I'm bored, I do AI affiliate work as a hobby. I also enjoy reading self-help books,
+                        playing chess, and solving Rubik's cubes.
+                    </p>
+                </div>
+
+                <div class="interest-tags reveal" aria-label="Hobbies and interests">
+                    <span class="pill"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Class of 2025–2026</span>
+                    <span class="pill"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> AI Affiliate Work</span>
+                    <span class="pill"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Self-Help Books</span>
+                    <span class="pill"><i class="fa-solid fa-chess" aria-hidden="true"></i> Chess</span>
+                    <span class="pill"><i class="fa-solid fa-cube" aria-hidden="true"></i> Rubik's Cube</span>
+                </div>
+
+                <div class="about-grid">
+                    <article class="about-card reveal">
+                        <button type="button" class="media-trigger" data-lightbox-group="gallery" data-src="images/Aboutme1.jpg" data-title="2025–2026 Graduation" data-caption="Graduating from St. Joseph High School of Sinacaban Inc. (Class of 2025–2026)." aria-label="Zoom 2025-2026 graduation photo">
+                            <img src="images/Aboutme1.jpg" alt="JR Dullin Maghanoy at his 2025-2026 high school graduation" class="pos-grad" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i> View photo</span>
+                        </button>
+                        <div class="about-card-body">
+                            <span class="card-kicker">Milestone</span>
+                            <h3>2025–2026</h3>
+                            <p>Senior High graduation at St. Joseph High School of Sinacaban Inc.</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card reveal">
+                        <button type="button" class="media-trigger" data-lightbox-group="gallery" data-src="images/Aboutme2.jpg" data-title="Hobby — AI Affiliate Work" data-caption="Crafting detailed prompts for AI-generated fashion affiliate photography while keeping original garment details intact." aria-label="Zoom AI affiliate hobby photo">
+                            <img src="images/Aboutme2.jpg" alt="Prompt workflow for AI fashion affiliate product visuals" class="pos-center" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i> View photo</span>
+                        </button>
+                        <div class="about-card-body">
+                            <span class="card-kicker">Hobby</span>
+                            <h3>AI Affiliate Work</h3>
+                            <p>Designing structured AI prompts for realistic fashion product creatives.</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card reveal">
+                        <button type="button" class="media-trigger" data-lightbox-group="gallery" data-src="images/Aboutme3.jpg" data-title="My Interest — Setup &amp; Cubing" data-caption="Late-night focus desk with my Rubik's cube timer (0:49.07), speedcube, and goal board." aria-label="Zoom interest and study setup photo">
+                            <img src="images/Aboutme3.jpg" alt="JR's focus desk setup with a Rubik's cube timer and goal whiteboard" class="pos-center" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i> View photo</span>
+                        </button>
+                        <div class="about-card-body">
+                            <span class="card-kicker">My Interest</span>
+                            <h3>Focus &amp; Cubing</h3>
+                            <p>Solving Rubik's cubes, playing chess, reading, and tracking daily goals.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 : SKILLS -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">02 / What I'm learning</span>
+                    <h2 class="section-title">Skills</h2>
+                    <p class="section-desc">
+                        Core technical and problem-solving skills I'm actively sharpening through coursework, tutorials, and hands-on projects.
+                    </p>
+                </div>
+
+                <div class="skills-card reveal">
+                    <div class="skill-row" data-level="70">
+                        <div class="skill-info">
+                            <div class="skill-name-wrap">
+                                <span class="skill-icon accent-violet"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3 class="skill-name">AI Prompting</h3>
+                                    <span class="skill-meta">Debugging, learning &amp; creative workflows</span>
+                                </div>
+                            </div>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="progress-track" role="progressbar" aria-label="AI Prompting skill level" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-fill" style="--level: 70%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row" data-level="60">
+                        <div class="skill-info">
+                            <div class="skill-name-wrap">
+                                <span class="skill-icon accent-yellow"><i class="fa-brands fa-python" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3 class="skill-name">Python</h3>
+                                    <span class="skill-meta">Foundations, math module &amp; CLI calculators</span>
+                                </div>
+                            </div>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                        <div class="progress-track" role="progressbar" aria-label="Python skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-fill" style="--level: 60%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row" data-level="60">
+                        <div class="skill-info">
+                            <div class="skill-name-wrap">
+                                <span class="skill-icon accent-orange"><i class="fa-brands fa-html5" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3 class="skill-name">HTML</h3>
+                                    <span class="skill-meta">Semantic structure, links, forms &amp; embeds</span>
+                                </div>
+                            </div>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                        <div class="progress-track" role="progressbar" aria-label="HTML skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-fill" style="--level: 60%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row" data-level="60">
+                        <div class="skill-info">
+                            <div class="skill-name-wrap">
+                                <span class="skill-icon accent-blue"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3 class="skill-name">CSS</h3>
+                                    <span class="skill-meta">Flexbox, Grid, variables &amp; responsive layouts</span>
+                                </div>
+                            </div>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                        <div class="progress-track" role="progressbar" aria-label="CSS skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-fill" style="--level: 60%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-row" data-level="60">
+                        <div class="skill-info">
+                            <div class="skill-name-wrap">
+                                <span class="skill-icon accent-emerald"><i class="fa-solid fa-brain" aria-hidden="true"></i></span>
+                                <div>
+                                    <h3 class="skill-name">Logical Skill</h3>
+                                    <span class="skill-meta">Structured thinking, chess &amp; algorithmic puzzles</span>
+                                </div>
+                            </div>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                        <div class="progress-track" role="progressbar" aria-label="Logical Skill level" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-fill" style="--level: 60%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="skills-footer">
+                        <span class="skills-footer-label">Currently using:</span>
+                        <div class="tool-pills">
+                            <span><i class="fa-solid fa-code" aria-hidden="true"></i> VS Code</span>
+                            <span><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</span>
+                            <span><i class="fa-solid fa-robot" aria-hidden="true"></i> AI Assistants</span>
+                            <span><i class="fa-solid fa-terminal" aria-hidden="true"></i> Python CLI</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 : PROJECTS -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">03 / Selected work</span>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-desc">
+                        Snapshots of my coding lessons, portfolio builds, and AI workflows. Click any preview to zoom in.
+                    </p>
+                </div>
+
+                <div class="filter-bar reveal" role="tablist" aria-label="Filter projects">
+                    <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                    <button type="button" class="filter-btn" data-filter="python" role="tab" aria-selected="false">Python</button>
+                    <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web Dev</button>
+                    <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI</button>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <article class="project-card reveal" data-category="python">
+                        <button type="button" class="media-trigger project-thumb" data-lightbox-group="gallery" data-src="images/project1.png" data-title="Python — Bro Code Lessons" data-caption="17+ progressive Python practice scripts including math imports, a basic calculator, and a compound interest calculator." aria-label="Zoom Python project screenshot">
+                            <img src="images/project1.png" alt="VS Code file explorer showing Python lessons 1 to 17 including calculator and compound interest projects" class="pos-contain-dark" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i> Click to inspect</span>
+                        </button>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="badge">Python</span>
+                                <span class="project-index">01</span>
+                            </div>
+                            <h3>Python Practice Lessons</h3>
+                            <p>Hands-on scripts following Bro Code lessons — covering fundamentals, <code>math</code> imports, a calculator, and a compound interest calculator.</p>
+                            <div class="tech-tags">
+                                <span>Python</span>
+                                <span>Math Module</span>
+                                <span>CLI</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="web">
+                        <button type="button" class="media-trigger project-thumb" data-lightbox-group="gallery" data-src="images/project2.png" data-title="HTML — Portfolio Structure" data-caption="Building semantic HTML5 markup for my personal portfolio with Google Fonts, Font Awesome icons, and clean section landmarks." aria-label="Zoom HTML project screenshot">
+                            <img src="images/project2.png" alt="VS Code showing index.html source code for the portfolio website" class="pos-top-left" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i> Click to inspect</span>
+                        </button>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="badge badge-orange">Web Dev</span>
+                                <span class="project-index">02</span>
+                            </div>
+                            <h3>HTML Portfolio Structure</h3>
+                            <p>Clean semantic HTML5 architecture organizing the navbar, hero intro, about gallery, skills, project showcase, contacts, and message form.</p>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>Font Awesome</span>
+                                <span>Semantics</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="web">
+                        <button type="button" class="media-trigger project-thumb" data-lightbox-group="gallery" data-src="images/project3.png" data-title="CSS — Styling &amp; Layout" data-caption="Styling the portfolio with CSS custom properties, smooth scrolling, Flexbox, Grid, responsive breakpoints, and dark mode." aria-label="Zoom CSS project screenshot">
+                            <img src="images/project3.png" alt="VS Code showing style.css variables, reset rules, and navbar styling" class="pos-top-left" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i> Click to inspect</span>
+                        </button>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="badge badge-blue">Web Dev</span>
+                                <span class="project-index">03</span>
+                            </div>
+                            <h3>CSS Styling &amp; Responsive Design</h3>
+                            <p>Custom CSS variables, Flexbox &amp; Grid layouts, smooth scrolling, theme tokens, and mobile-first responsive rules built from scratch.</p>
+                            <div class="tech-tags">
+                                <span>CSS3</span>
+                                <span>Flexbox / Grid</span>
+                                <span>Dark Mode</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="ai">
+                        <button type="button" class="media-trigger project-thumb" data-lightbox-group="gallery" data-src="images/project4.jpg" data-title="AI Prompting — Debugging &amp; Workflows" data-caption="Using AI tools with clear visual screenshots and focused questions to diagnose missing Font Awesome icons and fix HTML issues faster." aria-label="Zoom AI prompting project screenshot">
+                            <img src="images/project4.jpg" alt="Screenshot of AI-assisted debugging conversation fixing missing Font Awesome logo" class="pos-center" loading="lazy">
+                            <span class="zoom-hint" aria-hidden="true"><i class="fa-solid fa-expand"></i> Click to inspect</span>
+                        </button>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="badge badge-violet">AI</span>
+                                <span class="project-index">04</span>
+                            </div>
+                            <h3>AI-Assisted Debugging</h3>
+                            <p>Leveraging AI tools with targeted context and screenshots to troubleshoot HTML/CSS issues faster, understand root causes, and accelerate learning.</p>
+                            <div class="tech-tags">
+                                <span>Prompting</span>
+                                <span>Debugging</span>
+                                <span>Workflow</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 : CONTACT -->
+        <section class="section section-alt" id="contact">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">04 / Let's connect</span>
+                    <h2 class="section-title">Contacts</h2>
+                    <p class="section-desc">
+                        Feel free to reach out for study collaborations, project feedback, or just to say hello.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card reveal">
+                        <div class="contact-icon icon-email" aria-hidden="true">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:jr.maghanoy@nmsc.edu.ph" class="contact-value">jr.maghanoy@nmsc.edu.ph</a>
+                        </div>
+                        <button type="button" class="copy-btn" id="copy-email" data-copy="jr.maghanoy@nmsc.edu.ph" aria-label="Copy email address" title="Copy email">
+                            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                        </button>
+                    </div>
+
+                    <a href="https://github.com/jrdullin-codes" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card reveal">
+                        <div class="contact-icon icon-github" aria-hidden="true">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">@jrdullin-codes</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/j-r-maghanoy-391890452/" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card reveal">
+                        <div class="contact-icon icon-linkedin" aria-hidden="true">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">JR Dullin Maghanoy</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="https://www.facebook.com/profile.php?id=61585545472239" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card reveal">
+                        <div class="contact-icon icon-facebook" aria-hidden="true">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </div>
+                        <div class="contact-details">
+                            <span class="contact-label">Facebook</span>
+                            <span class="contact-value">Connect on Facebook</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6 : SEND A MESSAGE -->
+        <section class="section" id="message">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">05 / Drop a note</span>
+                    <h2 class="section-title">Send a Message</h2>
+                    <p class="section-desc">
+                        Use the form below to send me a direct message straight to my inbox.
+                    </p>
+                </div>
+
+                <div class="form-shell reveal">
+                    <div class="form-shell-bar">
+                        <div class="window-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="form-shell-title">direct-message &bull; jotform</span>
+                        <a href="https://form.jotform.com/263313807709056" target="_blank" rel="noopener noreferrer" class="form-external-link">
+                            Open in new tab <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                    <iframe
+                        class="jotform-embed"
+                        src="https://form.jotform.com/263313807709056"
+                        title="Send a message to JR Dullin Maghanoy"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark brand-mark-sm" aria-hidden="true">JR</span>
+                <span>&copy; <span id="current-year">2026</span> JR Dullin Maghanoy &bull; UNM Tangub City</span>
+            </div>
+
+            <div class="footer-links">
+                <a href="https://github.com/jrdullin-codes" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/j-r-maghanoy-391890452/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61585545472239" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="mailto:jr.maghanoy@nmsc.edu.ph" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#home" class="back-to-top" aria-label="Back to top" title="Back to top">
+                    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UNIFIED LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+        <div class="lightbox-backdrop" data-close-lightbox></div>
+        <div class="lightbox-dialog">
+            <div class="lightbox-header">
+                <div>
+                    <h3 id="lightbox-title">Image Preview</h3>
+                    <p id="lightbox-caption"></p>
+                </div>
+                <div class="lightbox-controls">
+                    <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+                    <button type="button" class="lightbox-btn" id="lightbox-close" aria-label="Close preview">
+                        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="lightbox-stage">
+                <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+                <img src="" alt="" id="lightbox-img">
+                <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

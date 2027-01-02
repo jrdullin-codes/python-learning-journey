@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Minimal portfolio of JR Dullin Maghanoy — student and software developer building clean web applications and Python tools." />
+    <meta name="theme-color" content="#0b0b0d" />
+    <title>JR Maghanoy — Software Developer</title>
+
+    <!-- Zero-flash theme bootstrap -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("portfolio-theme");
+          var theme = saved === "light" || saved === "dark" ? saved : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute("content", theme === "light" ? "#fafafa" : "#0b0b0d");
+          }
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+
+    <!-- Typography: Inter + JetBrains Mono with graceful system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Subtle ambient spotlight (desktop fine-pointer only) -->
+    <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Home">
+          <span id="brand-monogram">jm.</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="theme-toggle"
+            aria-label="Switch to light mode"
+            aria-pressed="false"
+            title="Toggle theme"
+          >
+            <!-- Sun icon (shown in dark mode) -->
+            <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <!-- Moon icon (shown in light mode) -->
+            <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="8" x2="20" y2="8"></line>
+              <line x1="4" y1="16" x2="20" y2="16"></line>
+            </svg>
+            <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile navigation drawer -->
+      <div class="mobile-nav" id="mobile-nav" hidden>
+        <div class="container mobile-nav-inner">
+          <a href="#work" class="mobile-nav-link"><span>01</span>Work</a>
+          <a href="#about" class="mobile-nav-link"><span>02</span>About</a>
+          <a href="#experience" class="mobile-nav-link"><span>03</span>Experience</a>
+          <a href="#contact" class="mobile-nav-link"><span>04</span>Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="container hero-inner">
+          <div class="status-pill reveal" id="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="status-text">Available for internships &amp; projects</span>
+          </div>
+
+          <div class="hero-copy">
+            <p class="hero-eyebrow mono reveal" id="hero-eyebrow">JR Dullin Maghanoy — Student &amp; Software Developer</p>
+            <h1 class="hero-title reveal" id="hero-title">Building clean software for the web &amp; beyond.</h1>
+            <p class="hero-bio reveal" id="hero-bio">
+              Computer science student and developer focused on fast, minimal interfaces, practical Python tools, and reliable full-stack systems.
+            </p>
+          </div>
+
+          <div class="hero-actions reveal">
+            <a href="#work" class="btn btn-primary">
+              View Selected Work
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="8 7 17 7 17 16"></polyline>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="hero-copy-email">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              Copy Email
+            </button>
+          </div>
+
+          <dl class="hero-meta reveal" id="hero-meta" aria-label="Quick details">
+            <!-- Populated by app.js -->
+          </dl>
+        </div>
+      </section>
+
+      <!-- Selected Work -->
+      <section class="section" id="work" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-index mono">01 / WORK</p>
+              <h2 class="section-title" id="work-heading">Selected Projects</h2>
+            </div>
+
+            <div class="work-controls">
+              <div class="filter-group" id="project-filters" role="group" aria-label="Filter projects by category">
+                <!-- Populated by app.js -->
+              </div>
+
+              <div class="view-toggle" role="group" aria-label="Project layout">
+                <button type="button" class="view-btn is-active" data-view="grid" aria-label="Grid view" aria-pressed="true" title="Grid view">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  </svg>
+                </button>
+                <button type="button" class="view-btn" data-view="list" aria-label="List view" aria-pressed="false" title="List view">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="projects-container" id="projects-container" data-view="grid" aria-live="polite">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- About & Stack -->
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-index mono">02 / ABOUT</p>
+              <h2 class="section-title" id="about-heading">Background &amp; Stack</h2>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-narrative reveal">
+              <h3 class="about-lead" id="about-lead"></h3>
+              <div class="about-paragraphs" id="about-paragraphs"></div>
+              <div class="principles-list" id="principles-list"></div>
+            </div>
+
+            <div class="skills-panel reveal" id="skills-panel" aria-label="Technical skills">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience & Education -->
+      <section class="section" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <p class="section-index mono">03 / EXPERIENCE</p>
+              <h2 class="section-title" id="experience-heading">Experience &amp; Education</h2>
+            </div>
+          </div>
+
+          <ol class="timeline" id="timeline">
+            <!-- Populated by app.js -->
+          </ol>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-card reveal">
+            <p class="section-index mono">04 / CONTACT</p>
+            <h2 class="contact-title" id="contact-heading">Let's build something together.</h2>
+            <p class="contact-subtext" id="contact-subtext">
+              Open to internships, collaborative side projects, and interesting conversations about software and minimal design.
+            </p>
+
+            <div class="contact-actions">
+              <a href="mailto:hello@jrmaghanoy.dev" class="btn btn-primary" id="contact-email-link">
+                Say Hello
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="8 7 17 7 17 16"></polyline>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-secondary" id="contact-copy-email">
+                <span class="mono" id="contact-email-text">hello@jrmaghanoy.dev</span>
+              </button>
+            </div>
+
+            <div class="social-row" id="social-row" aria-label="Social links">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-note mono" id="footer-note">© 2026 JR Maghanoy</p>
+        <div class="footer-right">
+          <span class="footer-hint mono">Crafted with HTML, CSS &amp; JS</span>
+          <a href="#top" class="footer-top mono">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-summary"
+      hidden
+    >
+      <div class="modal-surface" tabindex="-1">
+        <div class="modal-topbar">
+          <div class="modal-meta-line mono">
+            <span id="modal-index">01</span>
+            <span aria-hidden="true">/</span>
+            <span id="modal-category">Web</span>
+            <span aria-hidden="true">·</span>
+            <span id="modal-year">2026</span>
+          </div>
+          <button type="button" class="icon-btn" id="modal-close" aria-label="Close project details">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-art" id="modal-art" aria-hidden="true"></div>
+
+        <div class="modal-body">
+          <h3 class="modal-title" id="modal-title">Project Title</h3>
+          <p class="modal-tagline" id="modal-tagline"></p>
+          <p class="modal-summary" id="modal-summary"></p>
+
+          <div class="modal-details-grid">
+            <div>
+              <span class="detail-label mono">Role</span>
+              <p class="detail-value" id="modal-role"></p>
+            </div>
+            <div>
+              <span class="detail-label mono">Stack</span>
+              <div class="modal-stack" id="modal-stack"></div>
+            </div>
+          </div>
+
+          <div class="modal-highlights-wrap">
+            <span class="detail-label mono">Highlights</span>
+            <ul class="modal-highlights" id="modal-highlights"></ul>
+          </div>
+
+          <div class="modal-links" id="modal-links"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
